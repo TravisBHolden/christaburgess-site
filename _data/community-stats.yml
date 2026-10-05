@@ -1,67 +1,69 @@
 # Community market stats — updated via HAR.com + supplemental sources
-# Last updated: August 11, 2026
-# Sources: HAR.com masterplan/subdivision pages (live counts via Google search metadata),
-#          Redfin, homes.com, katyhomesforsaletx.com, orchard.com
+# Last updated: October 5, 2026
+# Sources: HAR.com masterplan/subdivision live "for-sale" profile boxes (Homes for Sale,
+#          avg Sale Price, avg Price/Sqft), katyhomesforsaletx.com (median sold price, DOM,
+#          months of inventory), exprealty.com (Heritage Grand individual listings)
 # To update: edit values below and push. Jekyll rebuilds automatically.
 
-updated: "August 11, 2026"
+updated: "October 5, 2026"
 
 communities:
   cinco-ranch:
-    active: 225          # HAR masterplan_6 description, ~Aug 9 2026 (was 267 July 8)
-    avg_dom: 41          # katyhomesforsaletx: median CDOM 40.5 days (was 44)
-    avg_list_price: "$565,000"  # katyhomesforsaletx median sales price (+9% YoY, was $579,995)
-    avg_price_sqft: "$198"      # unchanged from July
-    price_range: "$320K – $1.1M"  # active listing range; estates exceed $2M
+    active: 174           # HAR masterplan_6/for-sale live profile, Oct 5 2026 (was 225 Aug 11)
+    avg_dom: 41           # katyhomesforsaletx: median CDOM 40.5 days (unchanged)
+    avg_list_price: "$636,570"  # HAR live avg sale price of active listings (was $565,000 — prior fig was katyhomesforsaletx median SOLD price, different metric)
+    avg_price_sqft: "$188"      # HAR live avg (was $198)
+    price_range: "$320K – $1.1M"  # katyhomesforsaletx active range $320K–$1.08M; estates exceed $2M — unchanged
     har_url: "https://www.har.com/cinco-ranch/masterplan_6"
 
   grand-lakes:
-    active: 40            # homes.com July 2026 (was 47)
+    active: 38            # HAR masterplan_15/for-sale live profile, Oct 5 2026 (was 40)
     avg_dom: 26           # homes.com; no new data, unchanged
-    avg_list_price: "$625,000"  # Redfin median sale price Jun 2026 $624,783 (was $595,000)
-    avg_price_sqft: "$196"      # unchanged
-    price_range: "$320K – $1.1M"  # homes.com July 2026: $319,900–$1,095,000
+    avg_list_price: "$637,723"  # HAR live avg sale price of active listings (was $625,000)
+    avg_price_sqft: "$185"      # HAR live avg (was $196)
+    price_range: "$320K – $1.1M"  # katyhomesforsaletx 77450 $329K–$1.22M / 77494 $367K–$1.0M — unchanged band
     har_url: "https://www.har.com/grand-lakes/masterplan_15"
     source_note: "ZIP 77450 & 77494"
 
   cross-creek-ranch:
-    active: 182           # HAR masterplan_80 search description, ~Aug 5 2026 (was 183)
-    avg_dom: 35           # Redfin/Orchard range 32–38 days; holding at 35
-    avg_list_price: "$619,500"  # Orchard 30-day median sale price (was $574,000)
-    avg_price_sqft: "$198"      # unchanged
-    price_range: "$289K – $1.55M"  # unchanged
+    active: 155           # HAR masterplan_80/for-sale live profile, Oct 5 2026 (was 182)
+    avg_dom: 58           # katyhomesforsaletx median CDOM, Oct 2026 (was 35 — notable slowdown, verify before using in client conversations)
+    avg_list_price: "$614,430"  # HAR live avg sale price of active listings (was $619,500)
+    avg_price_sqft: "$191"      # HAR live avg (was $198)
+    price_range: "$355K – $1.49M"  # katyhomesforsaletx active range $355K–$1.49M, Oct 2026 (was $289K – $1.55M)
     har_url: "https://www.har.com/cross-creek-ranch/masterplan_80"
 
   fulshear:
-    active: 857           # HAR zipcode_77441 August 2026 (was 807)
-    avg_list_price: "$595,872"  # HAR zipcode_77441 August 2026 (was $619,576)
-    avg_price_sqft: "$192"      # HAR zipcode_77441 August 2026 (was $195)
-    price_range: "$260K – $3.7M"  # unchanged
-    har_url: "https://www.har.com/fulshear/realestate/for_sale"
-    source_note: "ZIP 77441 total — includes all Fulshear communities"
+    active: 814           # HAR zipcode_77441/realestate, Oct 5 2026 (was 857)
+    avg_list_price: "$594,726"  # HAR zipcode_77441, Oct 2026 (was $595,872 — essentially flat)
+    avg_price_sqft: "$189"      # HAR zipcode_77441, Oct 2026 (was $192)
+    price_range: "$260K – $3.7M"  # NOT reverified this cycle — no fresh source found, carried forward from Aug 11
+    har_url: "https://www.har.com/zipcode_77441/realestate"
+    source_note: "ZIP 77441 total — includes all Fulshear communities. No avg_dom field: zip-level CDOM not reliably available (known gap since May 2026)."
 
   heritage-grand:
-    active: 5             # est. ~3–7; exprealty shows 3, texasrealestatesource June: 10 (was 10)
-    avg_dom: 54           # unchanged; no new CDOM data available
-    avg_list_price: "$340,000"  # est. (visible listings at $299,900; was $359,450)
-    avg_price_sqft: "$181"      # unchanged
-    price_range: "$299K – $460K"  # updated low end from visible active listing (was $310K – $460K)
+    active: 8             # HAR "Heritage Grand" subdivision for-sale AI summary, Oct 5 2026 (was 5 est.)
+    avg_dom: 54           # UNVERIFIED this cycle — no reliable fresh CDOM source found; flagged, not changed
+    avg_list_price: "$376,500"  # est. from 5 visible exprealty.com listings ($279,900–$519,900), Oct 2026 — sample covers 5 of 8 actives, treat as directional only (was $340,000 est.)
+    avg_price_sqft: "$181"      # UNVERIFIED this cycle — carried forward
+    price_range: "$280K – $520K"  # exprealty.com live listings Oct 2026: $279,900–$519,900 (was $299K – $460K)
     har_url: "https://www.har.com/heritage-grand/seniorliving_60"
-    market_note: "Very thin inventory — 55+ gated community; counts vary by source"
+    market_note: "Very thin inventory — 55+ gated community; counts vary by source. avg_list_price and avg_dom are low-confidence estimates — recommend verifying directly in HAR before quoting to clients."
 
   jordan-ranch:
-    active: 187           # HAR masterplan_118, ~July 22 2026 (was 175)
-    avg_dom: 60           # katyhomesforsaletx June 2026 (unchanged)
-    avg_list_price: "$587,000"  # unchanged
-    avg_price_sqft: "$186"      # unchanged
-    price_range: "$320K – $1.15M"  # unchanged
+    active: 177           # HAR masterplan_118/for-sale live profile, Oct 5 2026 (was 187)
+    avg_dom: 60           # katyhomesforsaletx, Oct 2026 — confirmed unchanged
+    avg_list_price: "$519,600"  # HAR live avg sale price of active listings (was $587,000 — prior fig was a blended/est. figure)
+    avg_price_sqft: "$193"      # HAR live avg (was $186)
+    price_range: "$320K – $1.15M"  # katyhomesforsaletx, Oct 2026 — confirmed unchanged
     har_url: "https://www.har.com/jordan-ranch/masterplan_118"
-    market_note: "Buyer's market — 6.7 months inventory, 23% fewer sales YoY"
+    market_note: "Buyer's market — 6.7 months inventory, 23% fewer sales YoY (confirmed unchanged Oct 2026)"
 
   bonterra-at-cross-creek-ranch:
-    active: 12            # HAR listing page AI summary: 12 homes (was 11)
-    avg_list_price: "$408,000"  # unchanged
-    avg_price_sqft: "$192"      # unchanged
-    price_range: "$290K – $650K"  # unchanged
+    active: 14            # HAR pricetrends/bonterra-at-cross-creek-ranch/for-sale page, Oct 5 2026 (was 12)
+    avg_dom: 65           # katyhomesforsaletx, Oct 2026 — NEW FIELD, was previously missing/blank on live page (4% slower YoY)
+    avg_list_price: "$408,000"  # katyhomesforsaletx median sold price, Oct 2026 — confirmed unchanged
+    avg_price_sqft: "$192"      # UNVERIFIED this cycle — carried forward (Cross Creek Ranch area estimate)
+    price_range: "$290K – $650K"  # katyhomesforsaletx, Oct 2026 — confirmed unchanged
     har_url: "https://www.har.com/pricetrends/bonterra-at-cross-creek-ranch-realestate/12283/for-sale"
     market_note: "55+ community within Cross Creek Ranch; thin resale market"
