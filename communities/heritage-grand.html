@@ -31,10 +31,12 @@ description: Heritage Grand at Cinco Ranch — Katy's premier 55+ active adult c
         <div class="stat-label">New This Week</div>
       </div>
       {% endif %}
+      {% if stats.avg_dom %}
       <div class="stat-box">
         <div class="stat-value">{{ stats.avg_dom }}</div>
         <div class="stat-label">Avg. Days on Market</div>
       </div>
+      {% endif %}
       <div class="stat-box">
         <div class="stat-value">{{ stats.price_range }}</div>
         <div class="stat-label">Price Range</div>
