@@ -40,11 +40,11 @@ communities:
     source_note: "ZIP 77441 total — includes all Fulshear communities."
 
   heritage-grand:
-    active: 8
+    active: 10
     avg_dom: 54
-    avg_list_price: "$376,500"
-    avg_price_sqft: "$181"
-    price_range: "$280K – $520K"
+    avg_list_price: "$395,314"
+    avg_price_sqft: "$185"
+    price_range: "$289K – $500K"
     har_url: "https://www.har.com/heritage-grand/seniorliving_60"
 
   jordan-ranch:
@@ -56,9 +56,9 @@ communities:
     har_url: "https://www.har.com/jordan-ranch/masterplan_118"
 
   bonterra-at-cross-creek-ranch:
-    active: 14
+    active: 12
     avg_dom: 65
-    avg_list_price: "$408,000"
-    avg_price_sqft: "$192"
-    price_range: "$290K – $650K"
+    avg_list_price: "$464,729"
+    avg_price_sqft: "$218"
+    price_range: "$320K – $695K"
     har_url: "https://www.har.com/pricetrends/bonterra-at-cross-creek-ranch-realestate/12283/for-sale"
