@@ -1,65 +1,64 @@
-# Community market stats — updated via HAR.com
-# Last updated: June 15, 2026
+# Community market stats — updated via HAR.com live profiles + Redfin / katyhomesforsaletx.com
+# Last updated: November 26, 2026
+# Sources: HAR.com masterplanned for-sale profiles (homes for sale, avg sale price, avg $/sqft),
+#          Redfin neighborhood pages (avg days on market), katyhomesforsaletx.com (price bands, CDOM)
 # To update: edit values below and push. Jekyll rebuilds automatically.
 
-updated: "June 15, 2026"
+updated: "November 26, 2026"
 
 communities:
   cinco-ranch:
-    active: 253
-    new_this_week: 10
-    avg_dom: 32
-    avg_list_price: "$669,077"
-    avg_price_sqft: "$192.94"
-    price_range: "$295K – $2.1M"
+    active: 171
+    avg_dom: 38
+    avg_list_price: "$643,756"
+    avg_price_sqft: "$188"
+    price_range: "$320K – $1.1M"
     har_url: "https://www.har.com/cinco-ranch/masterplan_6"
 
   grand-lakes:
-    active: 46
-    avg_list_price: "$680,180"
-    avg_price_sqft: "$189.98"
-    price_range: "$264K – $960K+"
+    active: 34
+    avg_list_price: "$703,763"
+    avg_price_sqft: "$193"
+    price_range: "$320K – $1.1M"
     har_url: "https://www.har.com/grand-lakes/masterplan_15"
     source_note: "ZIP 77450 & 77494"
 
   cross-creek-ranch:
-    active: 178
-    new_this_week: 3
-    avg_dom: 53
-    avg_list_price: "$632,182"
-    avg_price_sqft: "$197.47"
-    price_range: "$289K – $1.55M"
+    active: 152
+    avg_dom: 56
+    avg_list_price: "$612,900"
+    avg_price_sqft: "$189"
+    price_range: "$355K – $1.49M"
     har_url: "https://www.har.com/cross-creek-ranch/masterplan_80"
 
   fulshear:
-    active: 986
-    new_this_week: 38
-    avg_dom: 38
+    active: 750
+    avg_list_price: "$594,588"
+    avg_price_sqft: "$188"
     price_range: "$260K – $3.7M"
-    har_url: "https://www.har.com/fulshear/realestate/for_sale"
+    har_url: "https://www.har.com/zipcode_77441/realestate"
+    source_note: "ZIP 77441 total — includes all Fulshear communities."
 
   heritage-grand:
-    active: 11
-    new_this_week: 1
-    avg_dom: 47
-    avg_list_price: "$361,000"
-    price_range: "$310K – $460K"
-    har_url: "https://www.har.com/katy/realestate/for_sale?subdivisions=Heritage+Grand"
+    active: 8
+    avg_dom: 54
+    avg_list_price: "$376,500"
+    avg_price_sqft: "$181"
+    price_range: "$280K – $520K"
+    har_url: "https://www.har.com/heritage-grand/seniorliving_60"
 
   jordan-ranch:
-    active: 188
-    new_this_week: 3
-    avg_dom: 39
-    avg_list_price: "$537,551"
-    avg_price_sqft: "$194.46"
-    price_range: "$320K – $1.45M"
+    active: 163
+    avg_dom: 60
+    avg_list_price: "$522,538"
+    avg_price_sqft: "$194"
+    price_range: "$320K – $1.15M"
     har_url: "https://www.har.com/jordan-ranch/masterplan_118"
 
   bonterra-at-cross-creek-ranch:
-    active: 16
-    new_this_week: 2
-    avg_dom: 55
-    avg_list_price: "$485,000"
-    avg_price_sqft: "$206.39"
-    price_range: "$335K – $699K"
+    active: 14
+    avg_dom: 65
+    avg_list_price: "$408,000"
+    avg_price_sqft: "$192"
+    price_range: "$290K – $650K"
     har_url: "https://www.har.com/pricetrends/bonterra-at-cross-creek-ranch-realestate/12283/for-sale"
